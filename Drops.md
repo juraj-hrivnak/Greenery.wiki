@@ -1,4 +1,4 @@
-# Drops
+# How to use
 The format for the drops config is following:
 ```kotlin
 (itemStack)              | (chance)  | (blockState)

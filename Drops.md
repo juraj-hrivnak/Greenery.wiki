@@ -1,8 +1,8 @@
 # How to use
 The format for the drops config is following:
 ```kotlin
-(itemStack)              | (chance)  | (blockState)
-mod_name:item_name:count | 0.0 - 1.0 | key=value,key=value
+(itemStack: ItemStack)   | (chance: Double)  | (blockState: IBlockState)
+mod_name:item_name:count | 0.0 - 1.0         | key=value,key=value
 ```
 
 # Examples

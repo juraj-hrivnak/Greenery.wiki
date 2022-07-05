@@ -1,12 +1,12 @@
 # How to use
 The format for the drops config is following:
 ```kotlin
-mod_name:item_name:count | 0.0 - 1.0 | key=value,key=value
+(itemStack) mod_name:item_name:count | (chance) 0.0 - 1.0 | (blockState) key=value,key=value
 ```
 1. **(itemStack)** - First two parameters are required, and the third is optional.
 2. **(chance)** - Always required.
 3. **(blockState)** - Optional. It can have an unlimited amount of properties.
-- The vertical bar, `|`, must be between every parameter.
+- The vertical bar, `|`, is required between every parameter.
 
 Required types:
 ```kotlin

@@ -4,13 +4,14 @@ The format for the drops config is following:
 (itemStack)              | (chance)  | (blockState)
 mod_name:item_name:count | 0.0 - 1.0 | key=value,key=value
 ```
-
-```kotlin
-ResourceLocation:Int     | Double    | IProperty,IProperty
-```
 - **(itemStack)** - First two parameters are required, the third is optional.
 - **(chance)** - Always required.
-- **(blockState)** - Optional.
+- **(blockState)** - Optional. Can have unlimited amount of properties.
+
+Required types:
+```kotlin
+ResourceLocation:Int     | Double    | IBlockState
+```
 
 # Examples
 Adds one `minecraft:diamond` with a `100%` chance to drop when the plant has `age=3` property.

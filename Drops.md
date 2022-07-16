@@ -43,3 +43,4 @@ As you can see, spaces don't matter.
 ```kotlin
 minecraft  : diamond   |1. 0  |age=3
 ```
+Go wild with your configuration!

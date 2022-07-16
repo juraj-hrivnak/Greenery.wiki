@@ -24,7 +24,8 @@ Adds three `minecraft:diamond`s with a `50%` chance to drop.
 minecraft:diamond:3 | 0.5
 ```
 
-Drops the default item for the plant with a `100%` chance when the plant has `age=3` and `single=false` properties.
+Drops the default item for the plant with a `100%` chance when the plant has `age=3` and `single=false` properties.  
+For example, for cattail default item would be cattail. 😛
 ```kotlin
 $defaultItem | 1.0 | age=3,single=false
 ```

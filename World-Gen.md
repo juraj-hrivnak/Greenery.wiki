@@ -1,3 +1,5 @@
+### Config
+
 ```less
 dimension (Int) | condition* | generationChance (Double) | patchAttempts (Int) | plantAttempts (Int)
 ```

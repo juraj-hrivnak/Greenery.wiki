@@ -15,11 +15,15 @@ Adds one `minecraft:diamond` with a `100%` chance to drop when the plant has `ag
 minecraft:diamond | 1.0 | age=3
 ```
 
+<br/>
+
 Adds three `minecraft:diamond`s with a `50%` chance to drop.
 
 ```kotlin
 minecraft:diamond:3 | 0.5
 ```
+
+<br/>
 
 Drops the default item for the plant with a `100%` chance when the plant has `age=3` and `single=false` properties.
 For example, for cattail default item would be cattail. 😛
@@ -28,11 +32,15 @@ For example, for cattail default item would be cattail. 😛
 $defaultItem | 1.0 | age=3, single=false
 ```
 
+<br/>
+
 Drops the default seed item defined by forge with a `20%` chance. It should be compatible with all the mods altering default seeds. (For example [CraftTweaker](https://docs.blamejared.com/1.12/fr/Vanilla/Recipes/Seeds).)
 
 ```kotlin
 $defaultSeeds | 0.2
 ```
+
+<br/>
 
 The parser is smart! So even this is a valid configuration:
 

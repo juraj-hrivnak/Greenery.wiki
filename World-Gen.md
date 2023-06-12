@@ -40,6 +40,8 @@ You can reverse the condition using `!`:
 0 | !type:jungle | 1.0 | 16 | 64
 ```
 
+<br/>
+
 Use the keyword `anywhere` or `everywhere` to generate the plant in every biome:
 
 ```kotlin

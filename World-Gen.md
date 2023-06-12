@@ -1,23 +1,24 @@
-### Config
+# `worldGen` Configuration
 
-```less
+```kotlin
 dimension (Int) | condition* | generationChance (Double) | patchAttempts (Int) | plantAttempts (Int)
 ```
 
-Where `condition*` stands for:
-```less
-biome:modid:name (ResourceLocation)
-```
-or
-```less
-type:name (BiomeDictionary.Type)
-```
-or
-```
-anywhere
-```
+  - Where `condition` can be:
 
-### Examples
+    - ```kotlin
+      biome:modid:name (biome:ResourceLocation)
+      ```
+
+    - ```less
+      type:name (type:BiomeDictionary.Type)
+      ```
+
+    - ```
+      anywhere
+      ```
+
+## Examples
 
 Config for Barley:
 ```less

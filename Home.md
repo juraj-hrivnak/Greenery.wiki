@@ -1,8 +1,6 @@
 # Welcome to the Greenery wiki!
 
 Here you can learn how to:
-  - configure the world generation of plants.
-  - configure the drops for plants.
-  - add custom plants.
-  - remove default plants.
-
+  - configure the plants' world generation.
+  - configure the plants' drops.
+  - add custom plants and remove default plants.

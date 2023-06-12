@@ -20,7 +20,7 @@ dimension (Int) | condition* | generationChance (Double) | patchAttempts (Int) |
 
 ## Examples
 
-This will generate the plant in the `biomesoplenty:pasture` biome with a 100% chance, and in any biome with the `dry` and `sparse` BiomeDictionary type with a 50% chance:
+This will generate the plant in the `biomesoplenty:pasture` biome with a `100%` chance, and in any biome with the `dry` and `sparse` BiomeDictionary with a `50%` chance:
 
 ```kotlin
 0 | biome:biomesoplenty:pasture | 1.0 | 128 | 64

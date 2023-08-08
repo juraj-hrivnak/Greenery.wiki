@@ -4,18 +4,18 @@
 
 ## Greenery config
 
-```groovy
-📂greenery
-├── ⚙️config.cfg                  <- This is the main config file.
-└── 📂plants
-    ├── 📂emergent
-    │   └── 🌿your_plant.json     <- This is how you define custom plants!
-    ├── 📂submerged
-    │   └── [...]
-    └── 📂upland
-        └── 📂tall
-            └── [...]
-```
+<details open>
+ <summary>📂 <ins>greenery</ins></summary>
+  ┣━━━ ⚙️ config.cfg <sub><i>←This is the main config file.</i></sub> <br>
+  ┗━━━ 📂 plants <br>
+  &nbsp;&emsp;&emsp;┣━━━ 📂 emergent <br>
+  &nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ 🌿 your_plant.json <sub><i>←This is how you define custom plants!</i></sub> <br>
+  &nbsp;&emsp;&emsp;┣━━━ 📂 submerged <br>
+  &nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ <b>[...]</b> <br>
+  &nbsp;&emsp;&emsp;┗━━━ 📂 upland <br>
+  &nbsp;&emsp;&emsp;&nbsp;&emsp;&emsp;┗━━━ 📂 tall <br>
+  &nbsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┗━━━ <b>[...]</b>
+</details>
 
 ### Learn more...
 

@@ -1,8 +1,12 @@
 # Welcome to the Greenery Wiki!
 
 **Greenery**🌿 is a powerful **world-generation mod**.
+1. generates a default set of plants, which can be modified or disabled
+2. able to create and generate custom plants
 
 ## Greenery config
+
+This is the Greenery config file structure:
 
 <details open>
  <summary>📂 <ins>greenery</ins></summary>

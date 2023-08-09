@@ -4,7 +4,7 @@
 1. It generates a **default set of plants**, which can be modified or disabled.
 2. It is able to **create** and generate **custom plants**.
 
-## Greenery config
+## Config
 
 This is the Greenery config file structure:
 
@@ -40,6 +40,8 @@ This is how _your_plant.json_ can look like:
     ]
 }
 ```
+
+To reload your `.json` configuration, run the command: `/greenery reload`
 
 ### Learn more...
 

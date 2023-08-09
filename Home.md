@@ -10,15 +10,15 @@ This is the Greenery config file structure:
 
 <details open>
  <summary>📂 <ins>greenery</ins></summary>
-  ┣━━━ ⚙️ config.cfg <sub><i>←This is the main config file.</i></sub> <br>
-  ┗━━━ 📂 plants <br>
-  &nbsp;&emsp;&emsp;┣━━━ 📂 emergent <br>
-  &nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ 🌿 your_plant.json <sub><i>←This is how you define custom plants!</i></sub> <br>
-  &nbsp;&emsp;&emsp;┣━━━ 📂 submerged <br>
-  &nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ <b>[...]</b> <br>
-  &nbsp;&emsp;&emsp;┗━━━ 📂 upland <br>
-  &nbsp;&emsp;&emsp;&nbsp;&emsp;&emsp;┗━━━ 📂 tall <br>
-  &nbsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┗━━━ <b>[...]</b>
+  &emsp;┣━━━ ⚙️ config.cfg &emsp;<sub><i>← The main config file</i></sub> <br>
+  &emsp;┗━━━ 📂 plants <br>
+  &emsp;&nbsp;&emsp;&emsp;┣━━━ 📂 emergent <br>
+  &emsp;&nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ 🌿 your_plant.json &emsp;<sub><i>← This is how you define custom plants!</i></sub> <br>
+  &emsp;&nbsp;&emsp;&emsp;┣━━━ 📂 submerged <br>
+  &emsp;&nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ <b>[...]</b> <br>
+  &emsp;&nbsp;&emsp;&emsp;┗━━━ 📂 upland <br>
+  &emsp;&nbsp;&emsp;&emsp;&nbsp;&emsp;&emsp;┗━━━ 📂 tall <br>
+  &emsp;&nbsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┗━━━ <b>[...]</b>
 </details>
 
 ### Learn more...

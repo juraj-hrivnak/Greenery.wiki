@@ -1,7 +1,7 @@
 # `drops` Configuration
 
 ```kotlin
-modid:name:count (ResourceLocation:Int) | chance (Double) | blockStates (List<IBlockState>)
+modid:name * count (ResourceLocation * Int)  | chance (Double) | blockStates (List<IBlockState>)
 ```
 
 - First two parameters are required!

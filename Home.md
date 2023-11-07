@@ -33,6 +33,7 @@ This is how _your_plant.json_ can look like:
     "compatibleFluids": [
         "water"
     ],
+    "hasOffset": true,
     "isSolid": true,
     "isHarmful": true,
     "drops": [

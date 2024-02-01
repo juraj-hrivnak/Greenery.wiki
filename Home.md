@@ -6,7 +6,7 @@
 
 ## Config
 
-Greenery's config is located in `config/greenery/`.
+Greenery config is located in `config/greenery/`.
 
 To reload your `.json` configuration, run the command: `/greenery reload`.
 

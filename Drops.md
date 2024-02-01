@@ -4,7 +4,7 @@
 modid:name * count (ResourceLocation * Int)  | chance (Double) | blockStates (List<IBlockState>)
 ```
 
-- The first two parameters are required
+- The first two parameters are required.
 - The third parameter is optional. It can have an unlimited amount of properties that must be comma-separated.
 
 ## Examples

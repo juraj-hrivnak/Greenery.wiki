@@ -6,6 +6,10 @@
 
 ## Config
 
+Greenery's config is located in `config/greenery/`.
+
+To reload your `.json` configuration, run the command: `/greenery reload`.
+
 <details open="true">
   <summary><h3>File structure</h3></summary>
 
@@ -72,8 +76,6 @@
   ```
 
 </details>
-
-To reload your `.json` configuration, run the command: `/greenery reload`
 
 ### Learn more...
 

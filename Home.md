@@ -19,13 +19,7 @@ To reload your `.json` configuration, run the command: `/greenery reload`.
    📂 greenery
    ┣━━━ ⚙️ config.cfg ← (Main config file)
    ┗━━━ 📂 plants ← (Plants config folder)
-        ┣━━━ 📂 emergent
-        ┃    ┗━━━ 🌿 your_plant.json ← (This is how you define custom plants)
-        ┣━━━ 📂 submerged
-        ┃    ┗━━━ [...]
-        ┗━━━ 📂 upland
-             ┗━━━ 📂 tall
-                  ┗━━━ [...]
+        ┗━━━ [...] ← (This is where Plant JSON config files are defined)
   ```
 
 </details>
@@ -81,4 +75,4 @@ To reload your `.json` configuration, run the command: `/greenery reload`.
 
   - [Configuring World Generation](https://github.com/juraj-hrivnak/Greenery/wiki/World-Gen)
   - [Configuring Drops](https://github.com/juraj-hrivnak/Greenery/wiki/Drops)
-  - [Creating Custom Plants](https://github.com/juraj-hrivnak/Greenery/wiki/Plants)
+  - [Plants config](https://github.com/juraj-hrivnak/Greenery/wiki/Plants)

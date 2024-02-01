@@ -6,41 +6,72 @@
 
 ## Config
 
-This is the Greenery config file structure:
+<details open="true">
+  <summary><h3>File structure</h3></summary>
 
-<details open>
- <summary>📂 <ins>greenery</ins></summary>
-  &emsp;┣━━━ ⚙️ config.cfg &emsp;<sub><i>← The main config file</i></sub> <br>
-  &emsp;┗━━━ 📂 plants <br>
-  &emsp;&nbsp;&emsp;&emsp;┣━━━ 📂 emergent <br>
-  &emsp;&nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ 🌿 your_plant.json &emsp;<sub><i>← This is how you define custom plants!</i></sub> <br>
-  &emsp;&nbsp;&emsp;&emsp;┣━━━ 📂 submerged <br>
-  &emsp;&nbsp;&emsp;&emsp;┃&nbsp;&nbsp;&nbsp;&emsp;┗━━━ <b>[...]</b> <br>
-  &emsp;&nbsp;&emsp;&emsp;┗━━━ 📂 upland <br>
-  &emsp;&nbsp;&emsp;&emsp;&nbsp;&emsp;&emsp;┗━━━ 📂 tall <br>
-  &emsp;&nbsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┗━━━ <b>[...]</b>
+  This is the Greenery config file structure:
+  
+  ```
+   📂 greenery
+   ┣━━━ ⚙️ config.cfg ← (Main config file)
+   ┗━━━ 📂 plants ← (Plants config folder)
+        ┣━━━ 📂 emergent
+        ┃    ┗━━━ 🌿 your_plant.json ← (This is how you define custom plants)
+        ┣━━━ 📂 submerged
+        ┃    ┗━━━ [...]
+        ┗━━━ 📂 upland
+             ┗━━━ 📂 tall
+                  ┗━━━ [...]
+  ```
+
 </details>
 
-This is how _your_plant.json_ can look like:
+<details open="true">
+  <summary><h3>Main config file</h3></summary>
 
-```json
-{
-    "worldGen": [
-        "0 | type:wet | 0.5 | 16 | 64",
-        "0 | type:swamp | 0.5 | 16 | 64",
-        "0 | type:lush | 0.5 | 16 | 64"
-    ],
-    "compatibleFluids": [
-        "water"
-    ],
-    "hasOffset": true,
-    "isSolid": true,
-    "isHarmful": true,
-    "drops": [
-        "minecraft:diamond | 0.2"
-    ]
-}
-```
+  These are the global config options. They can also be modified through the config GUI in-game.
+
+  1. `Remove Grass` \
+    - Whether to remove the vanilla and Biomes O' Plenty grass or not. \
+    - Default: `true`
+  2. `Generate Plants From Bonemeal` \
+    - Whether to grow new plants when using bonemeal or not. \
+    - Default: `true`
+  3. `Slowdown Modifier` \
+    - Slows down the movement through plants. Higher = slower. \
+    - Allowed range: `-100...100` \
+    - Default: `0.1`
+  4. `Generate Default Configs` \
+    - Whether to generate default plant configs or not. \
+    - Default: `true`
+
+</details>
+
+<details open="true">
+  <summary><h3>Plant JSON config file</h3></summary>
+
+  This is how _your_plant.json_ can look like:
+
+  ```yml
+  {
+      "worldGen": [
+          "0 | type:wet | 0.5 | 16 | 64",
+          "0 | type:swamp | 0.5 | 16 | 64",
+          "0 | type:lush | 0.5 | 16 | 64"
+      ],
+      "compatibleFluids": [
+          "water"
+      ],
+      "hasOffset": true,
+      "isSolid": true,
+      "isHarmful": true,
+      "drops": [
+          "minecraft:diamond | 0.2"
+      ]
+  }
+  ```
+
+</details>
 
 To reload your `.json` configuration, run the command: `/greenery reload`
 
@@ -48,3 +79,4 @@ To reload your `.json` configuration, run the command: `/greenery reload`
 
   - [Configuring World Generation](https://github.com/juraj-hrivnak/Greenery/wiki/World-Gen)
   - [Configuring Drops](https://github.com/juraj-hrivnak/Greenery/wiki/Drops)
+  - [Creating custom plants](https://github.com/juraj-hrivnak/Greenery/wiki/Plants)

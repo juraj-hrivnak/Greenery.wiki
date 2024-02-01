@@ -33,7 +33,7 @@ To reload your `.json` configuration, run the command: `/greenery reload`.
 <details open="true">
   <summary><h3>Main config file</h3></summary>
 
-  These are the global config options. They can also be modified through the config GUI in-game.
+  These are the global config options. They can also be modified through the in-game GUI.
 
   1. `Remove Grass` \
     - Whether to remove the vanilla and Biomes O' Plenty grass or not. \

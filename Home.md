@@ -79,4 +79,4 @@ To reload your `.json` configuration, run the command: `/greenery reload`
 
   - [Configuring World Generation](https://github.com/juraj-hrivnak/Greenery/wiki/World-Gen)
   - [Configuring Drops](https://github.com/juraj-hrivnak/Greenery/wiki/Drops)
-  - [Creating custom plants](https://github.com/juraj-hrivnak/Greenery/wiki/Plants)
+  - [Creating Custom Plants](https://github.com/juraj-hrivnak/Greenery/wiki/Plants)

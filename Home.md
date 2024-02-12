@@ -42,6 +42,9 @@ To reload your `.json` configuration, run the command: `/greenery reload`.
   4. `Generate Default Configs` \
     - Whether to generate default plant configs or not. \
     - Default: `true`
+  5. `Generate Plants In Superflat` \
+    - Whether to generate plants in the superflat world type. \
+    - Default: `true`
 
 </details>
 
